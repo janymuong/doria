@@ -24,4 +24,4 @@ The definition has no DHCP block on purpose. `srv` becomes the DHCP server later
 
 ---
 
-`Previous`: [00. Overview](00-overview.md) | `Next`: [02. The virtual machines and SSH access](02-vms-and-access.md)
+`Previous`: [00. PREMISE/Overview](README.md) | `Next`: [02. The virtual machines and SSH access](02-vms-and-access.md)
