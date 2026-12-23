@@ -99,7 +99,7 @@ Remove the old host keys first, then copy the key, then test the aliases:
     for ip in 192.168.50.10 192.168.50.11 192.168.50.20; do ssh-copy-id -i ~/.ssh/doria_ed25519.pub ops@"$ip"; done
     for h in mon srv client; do ssh "$h" hostname; done
 
-If the key or the aliases are gone, recreate them as in `walkthrough/02-vms-and-access.md`.
+If the key or the aliases are gone, recreate them as in [02-vms-and-access.md](02-vms-and-access.md).
 
 ### 6. Ansible can reach everything
 
@@ -150,3 +150,7 @@ The "Doria: backups" dashboard should then show PASS.
 
 - **Version numbers.** The same playbook installs whatever Debian and Grafana's repository offer on the day, so the structure rebuilds but the versions do not.
 - **The install itself.** It is manual. A Debian preseed file, or a cloud image with cloud-init, would remove it. Neither has been tried here.
+
+---
+
+Previous: [10. Limits and next steps](10-limits-and-next-steps.md) | Next: —

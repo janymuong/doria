@@ -22,3 +22,7 @@
 - The first lookup took 16 ms and the repeat took 0 ms, because of the cache.
 - **First check for "the internet is down":** if `ping 1.1.1.1` works and `ping deb.debian.org` fails, the problem is DNS, not the network.
 - An empty `command -v` over non-interactive SSH does not mean a program is missing. `/usr/sbin` was not on the path.
+
+---
+
+Previous: [05. Probes](05-probes.md) | Next: [07. Alerting](07-alerting.md)

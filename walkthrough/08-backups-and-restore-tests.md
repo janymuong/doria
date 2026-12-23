@@ -24,3 +24,7 @@ Ansible can rebuild `srv` from the repo, but not the files people put on it. Tha
 - The archives are on the same disk as the data. They protect against deleted or damaged files, not against the disk failing.
 - Only the newest archive is tested.
 - The script picks the "newest" archive by file name, which depends on the clock being right.
+
+---
+
+Previous: [07. Alerting](07-alerting.md) | Next: [09. Troubleshooting drills](09-troubleshooting-drills.md)

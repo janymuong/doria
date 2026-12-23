@@ -19,3 +19,7 @@
 - **Idempotency.** The second run reports `changed=0`. The playbook describes a state, and the machines are already in it.
 - **Drift correction.** The timezone on `srv` was changed by hand. The next run changed it back, and only on `srv`.
 - `--ask-become-pass` sends one password to every host, so the three passwords have to match.
+
+---
+
+Previous: [02. The virtual machines and SSH access](02-vms-and-access.md) | Next: [04. Metrics and dashboards](04-metrics-and-dashboards.md)

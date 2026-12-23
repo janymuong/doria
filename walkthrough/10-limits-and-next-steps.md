@@ -17,3 +17,7 @@
 - Move the passwords into Ansible Vault.
 - Add a Windows VM and practise the same tasks there.
 - Keep the asset log and the ticket notes in one place.
+
+---
+
+Previous: [09. Troubleshooting drills](09-troubleshooting-drills.md) | Next: [11. Rebuilding from nothing](11-rebuilding.md)

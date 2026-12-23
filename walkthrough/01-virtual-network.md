@@ -21,3 +21,7 @@ The definition has no DHCP block on purpose. `srv` becomes the DHCP server later
 - `Unable to create bridge virbr50: Package not installed` meant the running kernel had lost its modules after an update. A reboot fixed it.
 - `NO-CARRIER` on `virbr50` is normal while no VM is running.
 - `virsh` showed nothing until `LIBVIRT_DEFAULT_URI=qemu:///system` was set. Without it, it looks at the user session instead of the system one.
+
+---
+
+Previous: [00. Overview](00-overview.md) | Next: [02. The virtual machines and SSH access](02-vms-and-access.md)

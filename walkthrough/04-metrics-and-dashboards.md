@@ -20,3 +20,7 @@ In Prometheus, the query `up` shows 1 for every target.
 - "Connection refused" and "timed out" mean different things. Refused: the machine answered and nothing listens on that port. Timed out: nothing answered at all.
 - Files with `{{ }}` in them (dashboards, alert rules) are installed with `copy`, not `template`. Jinja would try to evaluate text that belongs to Grafana or Prometheus.
 - The Node Exporter Full dashboard is Grafana dashboard 1860, under the Apache 2.0 licence.
+
+---
+
+Previous: [03. Ansible basics](03-ansible-basics.md) | Next: [05. Probes](05-probes.md)

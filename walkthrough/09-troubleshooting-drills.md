@@ -23,3 +23,7 @@ The notes are in `docs/troubleshooting/`.
 - A running process is not the same as a reachable service.
 - Detection and notification are separate. A broken alert pipeline looks like a quiet day.
 - Fix the notification path before the fault, or you never learn whether anyone would have been told.
+
+---
+
+Previous: [08. Backups and restore tests](08-backups-and-restore-tests.md) | Next: [10. Limits and next steps](10-limits-and-next-steps.md)

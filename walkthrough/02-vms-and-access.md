@@ -37,3 +37,7 @@ Host aliases for `mon`, `srv` and `client` went into `~/.ssh/config`.
 - A server showing `graphical.target` as its default is normal on Debian. With no display manager installed it does nothing.
 - "terminal is not fully functional" means the VM does not know the host's `TERM` value. Use `--no-pager`, or connect with `TERM=xterm-256color ssh srv`.
 - `AF_VSOCK` lines on the console are harmless.
+
+---
+
+Previous: [01. The virtual network](01-virtual-network.md) | Next: [03. Ansible basics](03-ansible-basics.md)

@@ -18,3 +18,7 @@ Prometheus passes each target to the exporter with a relabel rule, so the graphs
 
 - **Layers fail separately.** With Grafana stopped, the HTTP probe for Grafana went to 0 while the ping probe and the exporter for `mon` stayed at 1. The host and its exporter were fine, and one service on it was down.
 - Probe durations were close to `ping` times, a little higher because a probe includes socket setup.
+
+---
+
+Previous: [04. Metrics and dashboards](04-metrics-and-dashboards.md) | Next: [06. DHCP and DNS](06-dhcp-and-dns.md)
