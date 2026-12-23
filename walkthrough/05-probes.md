@@ -21,4 +21,4 @@ Prometheus passes each target to the exporter with a relabel rule, so the graphs
 
 ---
 
-Previous: [04. Metrics and dashboards](04-metrics-and-dashboards.md) | Next: [06. DHCP and DNS](06-dhcp-and-dns.md)
+`Previous`: [04. Metrics and dashboards](04-metrics-and-dashboards.md) | `Next`: [06. DHCP and DNS](06-dhcp-and-dns.md)

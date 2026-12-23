@@ -20,4 +20,4 @@
 
 ---
 
-Previous: [09. Troubleshooting drills](09-troubleshooting-drills.md) | Next: [11. Rebuilding from nothing](11-rebuilding.md)
+`Previous`: [09. Troubleshooting drills](09-troubleshooting-drills.md) | `Next`: [11. Rebuilding from nothing](11-rebuilding.md)

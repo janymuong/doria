@@ -22,4 +22,4 @@
 
 ---
 
-Previous: [02. The virtual machines and SSH access](02-vms-and-access.md) | Next: [04. Metrics and dashboards](04-metrics-and-dashboards.md)
+`Previous`: [02. The virtual machines and SSH access](02-vms-and-access.md) | `Next`: [04. Metrics and dashboards](04-metrics-and-dashboards.md)

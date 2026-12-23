@@ -26,4 +26,4 @@ The notes are in `docs/troubleshooting/`.
 
 ---
 
-Previous: [08. Backups and restore tests](08-backups-and-restore-tests.md) | Next: [10. Limits and next steps](10-limits-and-next-steps.md)
+`Previous`: [08. Backups and restore tests](08-backups-and-restore-tests.md) | `Next`: [10. Limits and next steps](10-limits-and-next-steps.md)

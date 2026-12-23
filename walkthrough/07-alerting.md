@@ -30,4 +30,4 @@ Prometheus decides that something is wrong. Alertmanager decides who is told and
 
 ---
 
-Previous: [06. DHCP and DNS](06-dhcp-and-dns.md) | Next: [08. Backups and restore tests](08-backups-and-restore-tests.md)
+`Previous`: [06. DHCP and DNS](06-dhcp-and-dns.md) | `Next`: [08. Backups and restore tests](08-backups-and-restore-tests.md)

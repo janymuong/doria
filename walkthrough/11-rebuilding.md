@@ -153,4 +153,4 @@ The "Doria: backups" dashboard should then show PASS.
 
 ---
 
-Previous: [10. Limits and next steps](10-limits-and-next-steps.md) | Next: —
+`Previous`: [10. Limits and next steps](10-limits-and-next-steps.md) | `Next`: —

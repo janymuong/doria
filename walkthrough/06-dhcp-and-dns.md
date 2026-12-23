@@ -25,4 +25,4 @@
 
 ---
 
-Previous: [05. Probes](05-probes.md) | Next: [07. Alerting](07-alerting.md)
+`Previous`: [05. Probes](05-probes.md) | `Next`: [07. Alerting](07-alerting.md)

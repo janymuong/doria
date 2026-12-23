@@ -23,4 +23,4 @@ In Prometheus, the query `up` shows 1 for every target.
 
 ---
 
-Previous: [03. Ansible basics](03-ansible-basics.md) | Next: [05. Probes](05-probes.md)
+`Previous`: [03. Ansible basics](03-ansible-basics.md) | `Next`: [05. Probes](05-probes.md)

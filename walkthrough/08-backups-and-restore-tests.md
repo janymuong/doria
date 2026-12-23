@@ -27,4 +27,4 @@ Ansible can rebuild `srv` from the repo, but not the files people put on it. Tha
 
 ---
 
-Previous: [07. Alerting](07-alerting.md) | Next: [09. Troubleshooting drills](09-troubleshooting-drills.md)
+`Previous`: [07. Alerting](07-alerting.md) | `Next`: [09. Troubleshooting drills](09-troubleshooting-drills.md)

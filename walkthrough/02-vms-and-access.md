@@ -40,4 +40,4 @@ Host aliases for `mon`, `srv` and `client` went into `~/.ssh/config`.
 
 ---
 
-Previous: [01. The virtual network](01-virtual-network.md) | Next: [03. Ansible basics](03-ansible-basics.md)
+`Previous`: [01. The virtual network](01-virtual-network.md) | `Next`: [03. Ansible basics](03-ansible-basics.md)
